@@ -46,17 +46,10 @@ Koden blir også mer lesbar, og lettere å vedlikeholde.
 
 I koden vår vil det se slik ut:
 ```java
-public class Stakk <Type>{
-    
-    // En indre klasse (node)
-    private class Node<Type> {
-        private Node<Type> neste = null;
-        private Type objekt;
-        
-        // Contstrukta
-        private Node(Type objekt, Node<Type> neste) {
-            this.objekt = objekt;
-            this.neste = neste;
+public class Stack {
+    ...
+    private class IndreKlasse {
+        ...
         }
     }
 ```
