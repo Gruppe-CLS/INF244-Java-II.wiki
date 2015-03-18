@@ -1,4 +1,5 @@
 ### Stack
+I oppgaven til kap 4 skal vi lage en Stack helt fra bunnen av, med noen enkle metoder og vise det frem grafisk. 
 ***
 
 Kap 4 omhandler abstrakte datatyper(ADT), og snakker mest om ulike samlinger måter vi kan oppbevare de. De tre foskjellige samlingene(ADT) er: _Menge(set), Bag(Buckets)_ og _Graf(Noder)_. Kapittelet tar for seg Grafer som videre blir kalt for _trær_, og vi får en rask gjennomgang av de ulike typene trær:
@@ -28,3 +29,4 @@ Set:
 * TreeSet
 
 ### Oppgaven
+I oppgaven skal vi lage en Stack fra bunnen av. 
