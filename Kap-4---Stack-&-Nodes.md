@@ -14,10 +14,12 @@ Altså må vi velge mellom tid eller plass når vi velger mellom Liste eller Arr
 
 ## Relevante samlings-klasser
 For de som tar INF244 bør følgene klasser læres:
+
 Lister:
 * LinkedList
 * ArrayList
 * Vector
+
 Map:
 * HashMap
 * TreeMap
