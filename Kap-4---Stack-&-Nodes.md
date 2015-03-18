@@ -45,17 +45,18 @@ Det øker også innkapsling betraktelig, der klasse B kan få tilgang til data s
 Koden blir også mer lesbar, og lettere å vedlikeholde.
 
 I koden vår vil det se slik ut:
-`public class Stakk <Type>{`
+```java
+public class Stakk <Type>{
     
-    `// En indre klasse (node)`
-    `private class Node<Type> {`
-        `private Node<Type> neste = null;`
-        `private Type objekt;`
+    // En indre klasse (node)
+    private class Node<Type> {
+        private Node<Type> neste = null;
+        private Type objekt;
         
-        `// Contstrukta`
-        `private Node(Type objekt, Node<Type> neste) {`
-            `this.objekt = objekt;`
-            `this.neste = neste;`
-        `}`
-    `}`
-`}`
+        // Contstrukta
+        private Node(Type objekt, Node<Type> neste) {
+            this.objekt = objekt;
+            this.neste = neste;
+        }
+    }
+```
