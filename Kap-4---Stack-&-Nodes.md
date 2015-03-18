@@ -43,3 +43,19 @@ Det er en måte å logisk gruppere klasser som kun er i bruk på ett sted. F.eks
 Det øker også innkapsling betraktelig, der klasse B kan få tilgang til data som ligger som `private` i klasse A. Og vi vil på den måten også klare å holde klasse B skjult for omgivelsene.
 
 Koden blir også mer lesbar, og lettere å vedlikeholde.
+
+I koden vår vil det se slik ut:
+`public class Stakk <Type>{`
+    
+    `// En indre klasse (node)`
+    `private class Node<Type> {`
+        `private Node<Type> neste = null;`
+        `private Type objekt;`
+        
+        `// Contstrukta`
+        `private Node(Type objekt, Node<Type> neste) {`
+            `this.objekt = objekt;`
+            `this.neste = neste;`
+        `}`
+    `}`
+`}`
