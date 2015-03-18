@@ -25,6 +25,6 @@ Map:
 * TreeMap
 
 Set:
-*TreeSet
+* TreeSet
 
 ### Oppgaven
