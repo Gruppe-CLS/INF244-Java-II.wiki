@@ -29,4 +29,17 @@ Set:
 * TreeSet
 
 ### Oppgaven
-I oppgaven skal vi lage en Stack fra bunnen av. 
+Vi skal lage en Stack som skal fylles med en menge med `String`. Alle elementer som legges til i Stack'en får også en peker(node) som henviser til neste element i listen. 
+
+## Metodene
+Vi skal lage følgende metoder for Stack'en: `pop()` som henter ut og sletter det øverste elementet. `peep()` som kun viser det siste elementet uten å slette det. Og til slutt, `push()` som legger til et nytt element. 
+
+## Nestede klasser
+I denne oppgaven skal vi benytte oss av nestede klasser. Det finnes to typer nestede klasser, statiske og non-static. Vi skal bruke en `non-static nested class` som da heter "inner class". 
+
+# Hvorfor nestede klasser?
+Det er en måte å logisk gruppere klasser som kun er i bruk på ett sted. F.eks om en klasse kun blir bruk av en annen klasse så er det logisk å holde de to samlet. 
+
+Det øker også innkapsling betraktelig, der klasse B kan få tilgang til data som ligger som `private` i klasse A. Og vi vil på den måten også klare å holde klasse B skjult for omgivelsene.
+
+Koden blir også mer lesbar, og lettere å vedlikeholde.
